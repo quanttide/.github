@@ -52,10 +52,6 @@
 
 - 量潮文档中心 - https://docs.quanttide.com/
 
-### 量潮账号中心
-
-- 量潮账号中心 - https://account.quanttide.com/
-
 ### 量潮管理后台
 
 - 量潮管理后台 - https://admin.quanttide.com/
